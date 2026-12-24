@@ -1,0 +1,37 @@
+body {
+    background-image: url("christmas_dinner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #244b35;
+}
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+button {
+    width: 180px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#increment-btn {
+    background-color: #2563eb;
+}
+
+#save-btn {
+    background-color: #16a34a;
+}
+
